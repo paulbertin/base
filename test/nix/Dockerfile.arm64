@@ -45,6 +45,9 @@ RUN install-tool nix 2.35.2
 #--------------------------------------
 FROM base AS test-devenv
 
+ENV URL_REPLACE_0_FROM=https://github.com/containerbase/devenv-prebuild/
+ENV URL_REPLACE_0_TO=https://github.com/paulbertin/devenv-prebuild/
+
 # renovate: datasource=github-releases packageName=containerbase/devenv-prebuild versioning=docker
 RUN install-tool devenv 2.3.1
 
