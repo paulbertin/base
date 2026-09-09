@@ -63,7 +63,7 @@ RUN install-tool deno 2.9.6
 RUN install-tool devbox 0.18.0
 
 # renovate: datasource=github-releases packageName=containerbase/devenv-prebuild versioning=docker
-RUN install-tool devenv 2.3
+RUN install-tool devenv 2.3.1
 
 # renovate: datasource=dotnet packageName=dotnet-sdk
 RUN install-tool dotnet 10.0.400

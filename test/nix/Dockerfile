@@ -103,8 +103,11 @@ COPY --chown=12021:0 test/nix/devenv devenv
 
 USER 12021
 
+ENV URL_REPLACE_0_FROM=https://github.com/containerbase/devenv-prebuild/
+ENV URL_REPLACE_0_TO=https://github.com/paulbertin/devenv-prebuild/
+
 # renovate: datasource=github-releases packageName=containerbase/devenv-prebuild versioning=docker
-RUN install-tool devenv 2.3
+RUN install-tool devenv 2.3.1
 
 RUN set -ex; \
   devenv version

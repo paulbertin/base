@@ -46,7 +46,7 @@ RUN install-tool nix 2.35.2
 FROM base AS test-devenv
 
 # renovate: datasource=github-releases packageName=containerbase/devenv-prebuild versioning=docker
-RUN install-tool devenv 2.3
+RUN install-tool devenv 2.3.1
 
 #--------------------------------------
 # Image: final
